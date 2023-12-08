@@ -17,6 +17,8 @@ The administrator will need to create tasks for players to complete during the g
 Once you have started a room, you will be met with a room code. In the picture above, the room code is 0526. This is the code that should be shared with players. On the page, there are also two sliders. The first slider sets the number of imposters for your room. The second slider sets the number of tasks each crewmate should complete on average to win the game. Once you have enough players, to start the game, click "Start Game".
 
 <img width="1424" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/77b9d3aa-bb2c-40b1-ac3d-dc27c274ecd0">
+Once the game has been started, you will be met with the screen above. At the top, there is a progress bar. The progress bar tracks how many tasks the crewmates have completed out of their target. Each player is displayed on the screen, as the admin, you can see their status, mark them dead, or kick them from the game.
+
 <img width="377" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/74595198-d027-4108-b90b-cefc690116be">
 <img width="643" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/9010ba65-222b-4891-a200-1ba5750f1beb">
 <img width="497" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/b33c1f09-c777-4994-9af7-faa27a3a4686">
