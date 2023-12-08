@@ -1,1 +1,8 @@
 Welcome to the IRLAmongUs wiki!
+This is the repository for IRL Among Us!
+
+To get started with opening the project locally, refer to
+[How to Set Up the Project](https://github.com/NamrataAcharya02/IRLAmongUs/wiki/How-to-Set-Up-the-Project)
+
+To learn how to use the IRL Among Us! Application
+[How to use the web app](https://github.com/NamrataAcharya02/IRLAmongUs/wiki/How-to-use-the-web-app)
