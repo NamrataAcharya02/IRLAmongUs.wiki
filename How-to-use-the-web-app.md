@@ -34,7 +34,7 @@ When an emergency meeting is called, either by the admin or a player, a message 
 
 While voting is in session, living players should discuss who they think is the imposter and vote out a player or skip the vote. As the admin, if the players have voted out a player, mark that player as dead then click "End Emergency Meeting". If the vote is skipped, simply click "End Emergency Meeting".
 
-#Crewmate Screens
+# Crewmate Screens
 
 <img width="1440" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/ed7b6868-93c9-4ec2-a6e9-802032e00ee6">
 
