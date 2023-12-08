@@ -20,7 +20,10 @@ Once you have started a room, you will be met with a room code. In the picture a
 Once the game has been started, you will be met with the screen above. At the top, there is a progress bar. The progress bar tracks how many tasks the crewmates have completed out of their target. Each player is displayed on the screen, as the admin, you can see their status, mark them dead, or kick them from the game.
 
 <img width="377" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/74595198-d027-4108-b90b-cefc690116be">
+At the bottom of the page, there are two buttons. One of the buttons is to call an emergency meeting and the other button is to end the game. When an emergency meeting is called, all players in the room will see an emergency meeting page. To end the game, click "End game".
+
 <img width="643" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/9010ba65-222b-4891-a200-1ba5750f1beb">
+
 <img width="497" alt="image" src="https://github.com/NamrataAcharya02/IRLAmongUs/assets/96216128/b33c1f09-c777-4994-9af7-faa27a3a4686">
 
 
