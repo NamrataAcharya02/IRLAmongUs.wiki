@@ -34,7 +34,7 @@
 * Teach your players how to act “dead”. Some examples include sitting down on the spot, cracking open a glow stick, or raising a hand. Don’t forget to remind them that they should mark themselves as “dead”!
 * At the beginning of a game, it is recommended for all players to close their eyes, and then have all the Imposters open their eyes to see who the other Imposters are.
 
-# Imposter How to play
+# Imposter
 * To win: Kill crewmates (method to “kill” a player decided before the game starts or vote them out in emergency meetings) until the number of Imposters alive is the same as the number of Crewmates alive!
 * Your tasks are fake. Blend in with the Crewmates by pretending to do tasks.
 * You can either report a dead body or run away to escape suspicion.
@@ -43,7 +43,7 @@
 * If you are voted out in an emergency meeting, you are dead.
 * Don’t get caught!
 
-# Crewmate how to play
+# Crewmate
 * To win: Complete all tasks before Imposters kill all Crewmates to win or vote out all Imposters!
 * Report “dead” bodies, which calls an emergency meeting. You also have the option to not report a dead body if you see one.
 * Crewmates can ask the Admin to call an emergency meeting.
