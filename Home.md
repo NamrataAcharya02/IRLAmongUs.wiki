@@ -1,5 +1,5 @@
 Welcome to the IRLAmongUs wiki!
-This is the repository for IRL Among Us!
+This is the repository for IRL Among Us! This web application provides an interface for people to play Among Us! In real life.
 
 To get started with opening the project locally, refer to
 [How to Set Up the Project](https://github.com/NamrataAcharya02/IRLAmongUs/wiki/How-to-Set-Up-the-Project)
