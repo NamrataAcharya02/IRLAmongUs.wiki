@@ -6,3 +6,6 @@ To get started with opening the project locally, refer to
 
 To learn how to use the IRL Among Us! application, refer to
 [How to use the web app](https://github.com/NamrataAcharya02/IRLAmongUs/wiki/How-to-use-the-web-app)
+
+To learn how to play IRL Among Us!, refer to
+[How to Play](https://github.com/NamrataAcharya02/IRLAmongUs/wiki/How-to-use-the-web-app)
